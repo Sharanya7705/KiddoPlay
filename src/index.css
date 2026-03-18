@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Bubblegum+Sans&display=swap');
+
+@theme {
+  --font-sans: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bubblegum Sans", cursive;
+  
+  --color-kid-blue: #4CC9F0;
+  --color-kid-purple: #7209B7;
+  --color-kid-pink: #F72585;
+  --color-kid-yellow: #FFD60A;
+  --color-kid-green: #4CAF50;
+  --color-kid-orange: #FF9F1C;
+}
+
+body {
+  background-color: #F8F9FA;
+  color: #333;
+  overflow-x: hidden;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.bouncy {
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.bouncy:hover {
+  transform: scale(1.05);
+}
+
+.bouncy:active {
+  transform: scale(0.95);
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
